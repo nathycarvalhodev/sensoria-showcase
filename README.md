@@ -1,3 +1,5 @@
+[Português](README.md) | [English](README.en.md)
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2563EB,50:4F46E5,100:7C3AED&text=Sens%C3%B3ria&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Sistema%20de%20gest%C3%A3o%20integrada%20para%20rede%20de%20SPAs&descSize=20&descAlignY=60" width="100%" alt="Sensória, sistema de gestão integrada para rede de SPAs" />
