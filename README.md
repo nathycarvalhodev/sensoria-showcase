@@ -36,16 +36,18 @@ Se você só tem dois minutos, clique no link da demonstração aqui em cima e n
 1. [O que é o Sensória](#-o-que-é-o-sensória)
 2. [Para quem ele foi feito](#-para-quem-ele-foi-feito)
 3. [O problema que ele resolve](#-o-problema-que-ele-resolve)
-4. [O Sensória em números](#-o-sensória-em-números)
-5. [Mapa das áreas do sistema](#-mapa-das-áreas-do-sistema)
-6. [Funcionalidades por área](#-funcionalidades-por-área)
-7. [Fluxos passo a passo](#-fluxos-passo-a-passo)
-8. [Tecnologias usadas](#-tecnologias-usadas)
-9. [Como o sistema funciona por dentro, em linguagem simples](#-como-o-sistema-funciona-por-dentro-em-linguagem-simples)
-10. [Meu papel no projeto](#-meu-papel-no-projeto)
-11. [Como testar a demonstração](#-como-testar-a-demonstração)
-12. [Observações honestas](#-observações-honestas)
-13. [Glossário rápido](#-glossário-rápido)
+4. [Resultados e impacto](#-resultados-e-impacto)
+5. [O Sensória em números](#-o-sensória-em-números)
+6. [Mapa das áreas do sistema](#-mapa-das-áreas-do-sistema)
+7. [Galeria de telas](#-galeria-de-telas)
+8. [Funcionalidades por área](#-funcionalidades-por-área)
+9. [Fluxos passo a passo](#-fluxos-passo-a-passo)
+10. [Tecnologias usadas](#-tecnologias-usadas)
+11. [Como o sistema funciona por dentro, em linguagem simples](#-como-o-sistema-funciona-por-dentro-em-linguagem-simples)
+12. [Meu papel no projeto](#-meu-papel-no-projeto)
+13. [Como testar a demonstração](#-como-testar-a-demonstração)
+14. [Observações honestas](#-observações-honestas)
+15. [Glossário rápido](#-glossário-rápido)
 
 ---
 
@@ -104,6 +106,22 @@ O Sensória resolve isso juntando tudo em um ambiente só, com regras centraliza
 
 ---
 
+## 🎯 Resultados e impacto
+
+Aqui eu não vou inventar porcentagem bonita para enfeitar o texto. O impacto do Sensória aparece no jeito de operar, e dá para descrever com fatos do próprio contexto do projeto:
+
+| Fato do projeto | O que isso muda na operação |
+| --- | --- |
+| Rede de 5 unidades no mesmo sistema | A administração enxerga a rede toda em um lugar só, e cada unidade continua vendo apenas os dados dela |
+| Catálogo com 89 serviços | Serviço, preço e descrição ficam em um cadastro único, em vez de cada unidade manter a própria lista |
+| 4 clubes de fidelidade | Venda, benefício, uso e renovação do clube ficam registrados no sistema, com tela própria para acompanhar vencimento |
+| Operação sem planilha solta | Voucher, clube, comissão e atendimento nascem registrados no sistema, com histórico e auditoria, em vez de depender de arquivo paralelo e memória de alguém |
+| Agenda e financeiro no mesmo lugar | O atendimento marcado já conversa com pagamento, comissão e relatório, então o fechamento do mês não precisa juntar dados de várias fontes na mão |
+
+Em resumo: a rede troca a colcha de retalhos por uma regra única. Quem atende, quem gerencia a unidade e quem comanda a rede olham para a mesma informação, cada um no seu perfil. É esse o resultado que o sistema entrega no dia a dia, sem número inventado.
+
+---
+
 ## 🔢 O Sensória em números
 
 Estes são os números reais do contexto para o qual o sistema foi construído:
@@ -146,6 +164,32 @@ Pense no Sensória como uma casa com vários cômodos. Este é o mapa:
 | Páginas públicas | Site institucional, catálogo, clubes e agendamento aberto | Qualquer pessoa |
 | Totem | Check-in, loja, vouchers e pesquisa de satisfação na unidade | Cliente na unidade |
 | Configurações | Unidades, usuários, permissões, integrações e políticas | Administração |
+
+---
+
+## 📸 Galeria de telas
+
+Agora o passeio visual. As telas abaixo são da demonstração, com dados de exemplo criados só para apresentação. Nenhuma cliente real aparece aqui. Em cada figura eu conto o que olhar primeiro, como se a gente estivesse folheando o manual juntas e juntos.
+
+### Figura 1: a agenda do dia, profissional por profissional
+
+![Agenda do Sensória em grade de horários, com uma coluna para cada profissional](agenda.png)
+
+*Figura 1: a agenda é uma grade de horários com uma coluna para cada profissional. Cada bloco colorido é um atendimento, com serviço e status. Dá para filtrar por unidade e buscar cliente, sem precisar ligar para a unidade para saber quem está atendendo.*
+
+### Figura 2: a base de clientes com score e última visita
+
+![Lista de clientes do Sensória, com indicadores no topo e tabela de clientes](clientes.png)
+
+*Figura 2: a tela de clientes junta indicadores no topo, como clientes ativos e risco de churn, com a tabela da base. Cada linha mostra unidade, última visita, total gasto e score. É aqui que a equipe decide quem merece um contato de relacionamento.*
+
+### Figura 3: a visão geral da rede em uma tela só
+
+![Dashboard do Sensória com visão geral da rede, alertas e faturamento](print.png)
+
+*Figura 3: esta é a visão geral que abre este README. Ela resume a proposta do Sensória: agenda, clientes, clubes, financeiro e alertas conversando no mesmo ambiente, para a rede inteira trabalhar com a mesma informação.*
+
+Se alguma tela te deixou curiosa ou curioso, o link da demonstração está no topo deste README. Clique e explore com calma, porque os dados são de exemplo e nada quebra.
 
 ---
 
