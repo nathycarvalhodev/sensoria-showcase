@@ -25,7 +25,7 @@
 
 ## 👋 Oi, eu sou a Nathália
 
-Eu sou a Nathália Carvalho, desenvolvedora fullstack júnior. Na Territorialize, de agosto de 2025 a maio de 2026, eu liderei a equipe júnior de automação e IA e participei da construção de sistemas que rodam a operação de empresas de verdade, no dia a dia.
+Eu sou a Nathália Carvalho, engenheira de software e desenvolvedora fullstack júnior. Na Territorialize, de agosto de 2025 a maio de 2026, eu liderei a equipe júnior de automação e IA e participei da construção de sistemas que rodam a operação de empresas de verdade, no dia a dia.
 
 O Sensória é um desses projetos. Este README é o manual dele, escrito por mim, do jeito que eu explicaria para uma pessoa que nunca viu o sistema: o que ele é, para quem ele serve, o que cada área faz e como você pode testar tudo com calma.
 
@@ -457,7 +457,7 @@ Um exemplo completo: a cliente agenda pelo celular. A interface mostra os horár
 
 ## 🙋 Meu papel no projeto
 
-Eu sou desenvolvedora fullstack júnior e, na Territorialize, liderei a equipe júnior de automação e IA entre agosto de 2025 e maio de 2026.
+Eu sou engenheira de software e desenvolvedora fullstack júnior e, na Territorialize, liderei a equipe júnior de automação e IA entre agosto de 2025 e maio de 2026.
 
 No Sensória, meu trabalho passou por:
 
@@ -528,7 +528,7 @@ Se você é recrutadora, recrutador ou pessoa técnica avaliando meu trabalho, e
 
 <div align="center">
 
-Feito com carinho por **Nathália Carvalho**, desenvolvedora fullstack, automação e IA.
+Feito com carinho por **Nathália Carvalho**, engenheira de software e desenvolvedora fullstack, automação e IA.
 
 **[▶ Testar a demonstração do Sensória](https://nathycarvalhodev.github.io/sensoria/)**
 

@@ -25,7 +25,7 @@
 
 ## 👋 Hi, I am Nathália
 
-I am Nathália Carvalho, a junior fullstack developer. At Territorialize, from August 2025 to May 2026, I led the junior automation and AI team and took part in building systems that run the day to day operation of real companies.
+I am Nathália Carvalho, a software engineer and junior fullstack developer. At Territorialize, from August 2025 to May 2026, I led the junior automation and AI team and took part in building systems that run the day to day operation of real companies.
 
 Sensória is one of those projects. This README is its manual, written by me, the way I would explain it to someone who has never seen the system: what it is, who it is for, what each area does and how you can test everything at your own pace.
 
@@ -457,7 +457,7 @@ A complete example: the client books on her phone. The interface shows the times
 
 ## 🙋 My role in the project
 
-I am a junior fullstack developer and, at Territorialize, I led the junior automation and AI team between August 2025 and May 2026.
+I am a software engineer and junior fullstack developer and, at Territorialize, I led the junior automation and AI team between August 2025 and May 2026.
 
 On Sensória, my work went through:
 
@@ -528,7 +528,7 @@ If you are a recruiter or a technical person evaluating my work, I am happy to t
 
 <div align="center">
 
-Made with care by **Nathália Carvalho**, fullstack developer, automation and AI.
+Made with care by **Nathália Carvalho**, software engineer and fullstack developer, automation and AI.
 
 **[▶ Try the Sensória demo](https://nathycarvalhodev.github.io/sensoria/)**
 
